@@ -1,4 +1,4 @@
-# Bomberman — Duelo em tempo real
+# Bomberman
 
 Projeto da disciplina de Algoritmos e Programação II, desenvolvido em C++ para o console do Windows. O jogo permite que dois jogadores disputem uma partida no mesmo teclado, com movimentação simultânea, arenas carregadas de arquivos e histórico de resultados.
 
