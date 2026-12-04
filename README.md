@@ -7,7 +7,7 @@ Projeto da disciplina de Algoritmos e Programação II, desenvolvido em C++ para
 É necessário um compilador C++17 para Windows, como o MinGW. Na pasta do projeto, compile com:
 
 ```bash
-g++ -std=c++17 Bomberman_corrigido.cpp -o Bomberman.exe
+g++ -std=c++17 bomberman.cpp -o Bomberman.exe
 ```
 
 Execute `Bomberman.exe` na mesma pasta dos arquivos de mapas. Os mapas devem ser nomeados sequencialmente (`mapa1.txt`, `mapa2.txt`, etc.). O arquivo `historico.csv` é utilizado para armazenar os resultados.
